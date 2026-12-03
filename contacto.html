@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto y citas | Acompañamiento Tanatológico</title>
+  <meta name="description" content="Solicita una cita o cotización y escribe directamente por WhatsApp a la profesional de tu elección.">
+  <meta name="theme-color" content="#66507f">
+  <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><a class="skip-link" href="#main">Ir al contenido</a><div data-site-header></div>
+<main id="main">
+  <header class="page-hero"><div class="container"><p class="eyebrow">Contacto</p><h1>Hablemos de lo que necesitas</h1><p>Completa el formulario y se abrirá WhatsApp con tu mensaje listo para enviar a la profesional seleccionada.</p></div></header>
+  <section class="container contact-layout">
+    <aside class="contact-details" aria-label="Información de contacto">
+      <div class="detail"><strong>Dirección</strong><p>Via de los claveles #1104<br>colinas del Carmen</p></div>
+      <div class="detail"><strong>Horario</strong><p>De lunes a viernes de 9:00 a 14:00 y de 16:00 a 19:00.<br>Sábado de 9:00 a 14:00.</p></div>
+      <div class="detail"><strong>Citas y consultas</strong><p>Elige a una profesional en el formulario para enviarle tu mensaje por WhatsApp.</p></div>
+      <div class="map"><iframe data-map title="Mapa de Google Maps de Via de los claveles #1104, colinas del Carmen" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </aside>
+    <form id="contact-form" novalidate>
+      <div class="field-row">
+        <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required><p class="error" data-error-for="name"></p></div>
+        <div class="field"><label for="contact">Teléfono o correo</label><input id="contact" name="contact" autocomplete="email" required><p class="error" data-error-for="contact"></p></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="professional">¿Con quién quieres hablar?</label><select id="professional" name="professional" required><option value="">Selecciona una profesional</option></select><p class="error" data-error-for="professional"></p></div>
+        <div class="field"><label for="reason">Motivo</label><select id="reason" name="reason" required><option value="">Selecciona una opción</option><option value="Duelo por fallecimiento">Duelo por fallecimiento</option><option value="Enfermedad o final de vida">Enfermedad o final de vida</option><option value="Terapia psicológica">Terapia psicológica</option><option value="Solicitar cotización">Solicitar cotización</option></select><p class="error" data-error-for="reason"></p></div>
+      </div>
+      <div class="field"><label for="message">Mensaje</label><textarea id="message" name="message" required></textarea><p class="error" data-error-for="message"></p></div>
+      <div class="consent"><input id="consent" name="consent" type="checkbox" required><label for="consent">Acepto el tratamiento de mis datos personales y de los datos sensibles de salud emocional que decida compartir, conforme al <a href="privacidad.html">Aviso de privacidad</a>.</label></div>
+      <p class="error" data-error-for="consent"></p>
+      <button class="button" type="submit">Enviar por WhatsApp</button>
+    </form>
+  </section>
+</main>
+<div data-site-footer></div><script src="main.js"></script></body></html>

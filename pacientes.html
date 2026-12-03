@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Acceso de pacientes y citas | Acompañamiento Tanatológico</title>
+  <meta name="description" content="Inicia sesión para consultar horarios y reservar una cita con una profesional del consultorio.">
+  <meta name="theme-color" content="#66507f">
+  <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir al contenido</a><div data-site-header></div>
+  <main id="main">
+    <header class="page-hero"><div class="container"><p class="eyebrow">Espacio privado</p><h1>Acceso de pacientes</h1><p>Inicia sesión para consultar horarios disponibles y reservar una cita con tu profesional.</p></div></header>
+    <section class="container patient-portal">
+      <p class="portal-notice">El consultorio debe proporcionarte tu cuenta. Por seguridad, no hay registro público.</p>
+      <div id="portal-status" class="portal-status" role="status" aria-live="polite" hidden></div>
+      <section id="login-panel" class="portal-panel" aria-labelledby="login-title">
+        <h2 id="login-title">Iniciar sesión</h2>
+        <form id="login-form" class="portal-form">
+          <div class="field"><label for="login-email">Correo de usuario</label><input id="login-email" name="email" type="email" autocomplete="username" required></div>
+          <div class="field"><label for="login-password">Contraseña</label><input id="login-password" name="password" type="password" autocomplete="current-password" required></div>
+          <button class="button" type="submit">Entrar</button>
+        </form>
+      </section>
+      <section id="patient-panel" class="patient-panel" aria-labelledby="booking-title" hidden>
+        <div class="patient-bar"><p>Sesión iniciada como <strong id="patient-email"></strong></p><button id="logout-button" class="button button-outline" type="button">Cerrar sesión</button></div>
+        <div class="portal-panel">
+          <h2 id="booking-title">Reservar una cita</h2>
+          <form id="booking-form" class="portal-form">
+            <div class="field"><label for="booking-professional">Profesional</label><select id="booking-professional" name="professional" required><option value="">Selecciona una profesional</option></select></div>
+            <div class="field"><label for="booking-slot">Horario disponible</label><select id="booking-slot" name="slot" required disabled><option value="">Primero selecciona una profesional</option></select><p class="field-help">Los horarios se muestran en la zona horaria del consultorio.</p></div>
+            <div class="consent"><input id="booking-consent" name="consent" type="checkbox" required><label for="booking-consent">Acepto el tratamiento de mis datos personales, incluidos los datos sensibles de salud emocional relacionados con la atención que solicito, conforme al <a href="privacidad.html">Aviso de privacidad</a>.</label></div>
+            <div class="portal-actions"><button class="button" type="submit" disabled>Confirmar cita</button><button id="refresh-slots" class="button button-outline" type="button">Actualizar horarios</button></div>
+          </form>
+        </div>
+        <div class="portal-panel appointments-panel">
+          <h2>Mis citas</h2>
+          <ul id="appointment-list" class="appointment-list"><li>Cargando citas…</li></ul>
+        </div>
+      </section>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="main.js"></script>
+  <script src="pacientes.js"></script>
+</body>
+</html>
